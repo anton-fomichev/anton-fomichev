@@ -55,5 +55,5 @@ Currently also running an **AI startup** as Co-Founder & CTO — built from zero
 ---
 
 <div align="center">
-  <i>Open to senior / lead frontend and full-stack roles · Remote or Dubai</i>
+  <i>Open to senior / lead frontend and full-stack roles · Remote · Open to relocation</i>
 </div>
